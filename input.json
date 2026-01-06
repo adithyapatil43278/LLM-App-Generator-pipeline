@@ -1,0 +1,10 @@
+{
+  "task": "demo-app-004",
+  "brief": "Create a digital clock that displays the current time (hours, minutes, seconds) and updates live every second.",
+  "checks": [
+    "Uses only HTML, CSS, and JS",
+    "Uses JavaScript 'setInterval' to trigger updates every 1000ms",
+    "Formats the time correctly (e.g., 14:05:09)",
+    "Updates the DOM text content dynamically without refreshing the page"
+  ]
+}

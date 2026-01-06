@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and runtime artifacts
+pipeline.log
+compiled_prompt.txt
+llm_output.txt
+last_error.json
+
+# Generated output
+output/
+
+# Environment / secrets
+.env
+
+# OS noise
+.DS_Store
+Thumbs.db
